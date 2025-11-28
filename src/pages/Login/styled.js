@@ -27,4 +27,7 @@ export const Form = styled.form`
     border-radius: 4px;
     border: 1px solid #ddd;
   }
+  button {
+    background-color: ${primaryColor};
+  }
 `;

@@ -16,7 +16,41 @@ export function loginSuccess(payload) {
 
 export function loginFailure(payload) {
   return {
-    type: types.BOTAO_CLICADO_FAILURE,
+    type: types.LOGIN_FAILURE,
     payload,
+  };
+}
+export function registerRequest(payload) {
+  return {
+    type: types.REGISTER_REQUEST,
+    payload,
+  };
+}
+export function registerUpdatedSuccess(payload) {
+  return {
+    type: types.REGISTER_UPDATED_SUCCESS,
+    payload,
+  };
+}
+export function registerCreatedSuccess(payload) {
+  return {
+    type: types.REGISTER_CREATED_SUCCESS,
+    payload,
+  };
+}
+export function registerFailure(payload) {
+  return {
+    type: types.REGISTER_FAILURE,
+    payload,
+  };
+}
+export function clearRegisterSuccess() {
+  return {
+    type: types.CLEAR_REGISTER_SUCCESS,
+  };
+}
+export function clearLoginSuccess() {
+  return {
+    type: types.CLEAR_LOGIN_SUCCESS,
   };
 }

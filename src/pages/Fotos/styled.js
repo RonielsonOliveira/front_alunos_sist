@@ -1,20 +1,29 @@
 import styled from "styled-components";
 import { primaryColor } from "../../config/colors.js";
-
+import * as colors from "../../config/colors.js";
 export const Title = styled.h1`
-  background: ${primaryColor};
-  border-radius: 4px;
-  color: #fff;
-  justify-content: center;
-  align-items: center;
-  display: flex;
-  small {
-    font-size: 12pt;
-    margin-left: 15px;
-    color: aqua;
-  }
+  text-align: center;
 `;
 
-export const Paragrafo = styled.p`
-  font-size: 80px;
+export const Form = styled.form`
+  label {
+    width: 180px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eee;
+    border: 5px dashed ${colors.primaryColor};
+    margin: 30px auto;
+    cursor: pointer;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+  img {
+    width: 180px;
+    height: 180px;
+  }
+  input {
+    display: none;
+  }
 `;

@@ -1,5 +1,6 @@
 import styled from "styled-components";
-
+import { Link } from "react-router-dom";
+import { primaryColor } from "../../config/colors";
 export const AlunoContainer = styled.div`
   margin-top: 20px;
 
@@ -16,6 +17,12 @@ export const AlunoContainer = styled.div`
   }
 `;
 
+export const Header = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+`;
 export const ProfilePicture = styled.div`
   display: flex;
   align-items: center;
@@ -31,4 +38,21 @@ export const ProfilePicture = styled.div`
     border-radius: 50%;
     object-fit: cover;
   }
+`;
+
+export const NovoAluno = styled(Link)`
+  display: block;
+  color: #fff;
+  background-color: ${primaryColor};
+
+  width: 100px;
+  height: 55px;
+  text-align: center;
+  padding: 20px 0 10px 0;
+  border-radius: 8px;
+  text-decoration: none;
+`;
+export const Title = styled.h1`
+  text-align: center;
+  margin-left: 20px;
 `;
